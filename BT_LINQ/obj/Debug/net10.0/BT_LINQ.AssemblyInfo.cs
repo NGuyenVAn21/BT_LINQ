@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BT_LINQ")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+51c2d86bb10658733ffa7dcc68937c7a0ceb45c8")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bcc1157cf21c073a3c31163b3379e867431f3a03")]
 [assembly: System.Reflection.AssemblyProductAttribute("BT_LINQ")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BT_LINQ")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
